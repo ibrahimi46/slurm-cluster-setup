@@ -1,0 +1,15 @@
+# Python virtual environments
+venv/
+*.pyc
+__pycache__/
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
